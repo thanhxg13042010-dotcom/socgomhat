@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="https://sad.adsgram.ai/js/sad.min.js"></script>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:40px">
+<h2>🐿️ Sóc Gom Hạt</h2>
+<button id="b" style="font-size:20px;padding:16px 28px">📺 Xem quảng cáo +500</button>
+<p id="t"></p>
+<script>
+const tg=window.Telegram.WebApp;tg.ready();
+const ad=window.Adsgram.init({blockId:"BLOCKID"});
+document.getElementById("b").onclick=()=>{
+ document.getElementById("t").innerText="Dang tai...";
+ ad.show().then(()=>{tg.sendData("reward");})
+ .catch(()=>{document.getElementById("t").innerText="Chua co quang cao, thu lai sau";});
+};
+</script></body></html>
